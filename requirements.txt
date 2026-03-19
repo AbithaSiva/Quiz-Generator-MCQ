@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+pymupdf
+python-pptx
+fpdf2
+pandas
+scikit-learn
+nltk
+python-dotenv
